@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin - Nothing Too Small</title>
+</head>
+
+<body>
+
+<h2>Add New Item</h2>
+
+<input id="title" placeholder="Item Name"><br><br>
+
+<input id="price" placeholder="Price"><br><br>
+
+<input id="desc" placeholder="Description"><br><br>
+
+<select id="category">
+  <option value="home">Home</option>
+  <option value="mens">Men's</option>
+  <option value="womens">Women's</option>
+  <option value="electronics">Electronics</option>
+  <option value="tools">Tools</option>
+  <option value="auto">Auto</option>
+</select><br><br>
+
+<input type="file" id="imageFile"><br><br>
+
+<button onclick="addItem()">Add Item</button>
+
+<!-- IMPORTANT: script goes at the bottom -->
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
